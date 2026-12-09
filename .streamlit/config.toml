@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#4F6BED"
+
+[server]
+headless = true
+# このパソコンからだけ開けるようにする（同じWi-Fiの他の端末からは開けない）
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
